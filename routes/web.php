@@ -15,4 +15,8 @@ use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
     return view('welcome');
+
 });
+Route::get('/calendar/display', 'App\Http\Controllers\CalendarController@display')
+    ->name('calendar.display');
+
